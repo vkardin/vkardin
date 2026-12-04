@@ -42,6 +42,10 @@ I make small, focused tools that respect you. Every project is **free**, **MIT-l
     <td><b><a href="https://github.com/vkardin/tukk">Tukk</a></b> · Android app<br>Phone gestures for everyday actions: shake for the flashlight, flip face down for silence, tap the back to pause music.<br><sub><a href="https://github.com/vkardin/tukk/releases/latest">Android</a> · <a href="https://vkardin.github.io/tukk/">Website</a></sub></td>
   </tr>
   <tr>
+    <td align="center"><a href="https://github.com/vkardin/klokko"><img src="assets/klokko.svg" width="56" alt="Klokko"></a></td>
+    <td><b><a href="https://github.com/vkardin/klokko">Klokko</a></b> · Android app (Java)<br>A calm standby screen while the phone charges: clock faces, widgets, music with synced lyrics, weather, air raid alerts and outage schedules for Ukraine.<br><sub><a href="https://github.com/vkardin/klokko/releases/latest">Android</a> · <a href="https://vkardin.github.io/klokko/">Website</a></sub></td>
+  </tr>
+  <tr>
     <td align="center"><a href="https://github.com/vkardin/uni-homebot"><img src="assets/uni-homebot.svg" width="56" alt="UNI"></a></td>
     <td><b><a href="https://github.com/vkardin/uni-homebot">UNI</a></b> · Telegram bot + Mini App (Python)<br>Your home server in Telegram: apps, monitoring, news and repairs. Self-hosted, installs with one command.<br><sub><a href="https://github.com/vkardin/uni-homebot/releases/latest">Install</a> · <a href="https://vkardin.github.io/uni-homebot/">Website</a></sub></td>
   </tr>
