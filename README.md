@@ -1,4 +1,4 @@
-<a href="https://vkardin.github.io/"><img src="assets/banner.png" alt="vKardin: apps and extensions for video, screenshots, your home server and everyday tasks. Free, open source, no tracking." width="100%"></a>
+<a href="https://vkardin.github.io/"><img src="assets/banner.png" alt="Ten programs. Each fixes one small thing" width="100%"></a>
 
 <p align="center">
   <a href="https://vkardin.github.io/"><b>vkardin.github.io</b></a> ·
@@ -32,6 +32,10 @@ I make small, focused tools that respect you. Every project is **free**, **MIT-l
   <tr>
     <td align="center"><a href="https://github.com/vkardin/koly"><img src="assets/koly.svg" width="56" alt="Коли Є"></a></td>
     <td><b><a href="https://github.com/vkardin/koly">Коли Є</a></b> · Windows widget and Android app<br>Power outage schedules for every region of Ukraine: what is on now, a countdown to the next change, today and tomorrow. Works offline.<br><sub><a href="https://github.com/vkardin/koly/releases/latest">Download</a> · <a href="https://vkardin.github.io/koly/">Website</a></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/vkardin/porih"><img src="assets/porih.svg" width="56" alt="Поріг"></a></td>
+    <td><b><a href="https://github.com/vkardin/porih">Поріг</a></b> · Android app<br>A courier's route right to the door: the shortest order of stops, turn-by-turn navigation, the intercom code, and whether the power will be on when you arrive.<br><sub>First version on the way · <a href="https://github.com/vkardin/porih">Code</a></sub></td>
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/vkardin/blackoutmode"><img src="assets/blackoutmode.svg" width="56" alt="BlackoutMode"></a></td>
