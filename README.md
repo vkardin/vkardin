@@ -8,7 +8,7 @@
   <a href="https://www.tiktok.com/@vkard1n">TikTok</a>
 </p>
 
-I make small, focused tools that respect you. Every project is **free**, **MIT-licensed**, works **without accounts or cloud**, and **collects no data**. Interfaces come in English, Russian and Ukrainian.
+I make small, focused tools that respect you. Every project is **free**, **MIT-licensed**, works **without accounts or cloud**, and **collects no data**. Pages here and most interfaces come in English, Russian and Ukrainian.
 
 ## Programs
 
